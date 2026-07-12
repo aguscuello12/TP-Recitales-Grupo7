@@ -1,0 +1,25 @@
+﻿@model TP.Recitales.Web.Models.RecitalViewModel
+@{
+    ViewData["Title"] = "Borrar Recital";
+}
+
+<h2>¿Confirmás que querés borrar este recital?</h2>
+
+<div class="card" style="max-width: 500px;">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Nombre</h5>
+        <p class="card-text">
+            <strong>Artista:</strong> @Model.Artista<br />
+            <strong>Fecha:</strong> @Model.Fecha.ToString("dd/MM/yyyy HH:mm")<br />
+            <strong>Lugar:</strong> @Model.Lugar<br />
+            <strong>Precio:</strong> $@Model.PrecioEntrada<br />
+            <strong>Disponibles:</strong> @Model.CantidadDisponible
+        </p>
+
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger">Sí, borrar</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

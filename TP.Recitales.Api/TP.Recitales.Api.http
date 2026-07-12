@@ -1,0 +1,6 @@
+@TP.Recitales.Api_HostAddress = http://localhost:5233
+
+GET {{TP.Recitales.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

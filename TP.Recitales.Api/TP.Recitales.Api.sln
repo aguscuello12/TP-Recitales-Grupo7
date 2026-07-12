@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TP.Recitales.Api", "TP.Recitales.Api.csproj", "{E9EBBCCB-6BC3-4683-AAB8-9FD43F1AB485}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TP.Recitales.Web", "..\TP.Recitales.Web\TP.Recitales.Web.csproj", "{30856CB6-438E-40B2-8B73-E2BE2108731B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E9EBBCCB-6BC3-4683-AAB8-9FD43F1AB485}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9EBBCCB-6BC3-4683-AAB8-9FD43F1AB485}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9EBBCCB-6BC3-4683-AAB8-9FD43F1AB485}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9EBBCCB-6BC3-4683-AAB8-9FD43F1AB485}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30856CB6-438E-40B2-8B73-E2BE2108731B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30856CB6-438E-40B2-8B73-E2BE2108731B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30856CB6-438E-40B2-8B73-E2BE2108731B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30856CB6-438E-40B2-8B73-E2BE2108731B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C307108-2768-429F-97C5-4E8B1A085246}
+	EndGlobalSection
+EndGlobal

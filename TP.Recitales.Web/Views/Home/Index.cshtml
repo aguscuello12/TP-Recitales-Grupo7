@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mt-4">
+    <h1 class="display-5">Gestión de Entradas para Recitales</h1>
+    <p class="lead">Hola, @ViewBag.UserName 👋</p>
+</div>
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Recitales</h5>
+                <p class="card-text">Administrá los recitales del sistema.</p>
+                <a asp-controller="Recitales" asp-action="Index" class="btn btn-primary">Ir a Recitales</a>
+            </div>
+        </div>
+    </div>
+</div>
